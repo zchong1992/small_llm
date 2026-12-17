@@ -1,0 +1,12 @@
+# 生成物（跑训练会重新产出）
+out/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+
+# 系统文件
+.DS_Store
